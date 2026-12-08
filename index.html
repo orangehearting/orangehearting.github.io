@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wang Ziwen - IoT Engineering Student</title>
+<meta name="description" content="Wang Ziwen, Internet of Things Engineering student at NUIST and SETU. Embedded systems, micro:bit and device-cloud projects.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="mark">WZ</div>
+    <div class="identity">
+      <h1>Wang Ziwen</h1>
+      <p class="role">Internet of Things Engineering, BEng &middot; NUIST / SETU</p>
+      <p class="contact">
+        <a href="mailto:13615115272@163.com">13615115272@163.com</a>
+        <span class="sep">/</span>
+        <a href="https://github.com/orangehearting">github.com/orangehearting</a>
+        <br>Nanjing, China
+      </p>
+    </div>
+  </header>
+
+  <nav class="rail" aria-label="Sections">
+    <a href="#profile">Profile</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="profile">
+      <h2><span class="num">01</span> Profile</h2>
+      <p class="lede">
+        Third-year engineering student who likes the point where a sensor, a cable and a screen
+        start working together. I build small connected devices, write the firmware and the host
+        side myself, and document what failed as carefully as what worked.
+      </p>
+      <p>
+        My current interest is the device-to-cloud path: how a microcontroller frames data,
+        what a platform does with it, and what can be decided on the device so that less of it
+        has to leave. The project below is the clearest example of that.
+      </p>
+    </section>
+
+    <section id="work">
+      <h2><span class="num">02</span> Selected work</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Face recognition with a micro:bit robot</h3>
+          <p class="meta">2026 &middot; team of two &middot; MicroPython, UART, SHA-256</p>
+        </div>
+        <p>
+          A Tiny:bit Pro car fitted with a micro:bit V2 and a K210 vision module. The camera
+          detects and recognises faces; the micro:bit reads a framed serial protocol, shows a
+          digit for each enrolled person and rejects unknown faces. The third version replaces
+          the face id with a salted SHA-256 fingerprint before it is logged, so the console
+          never prints who was seen.
+        </p>
+        <ul class="facts">
+          <li>Frame protocol parsed byte by byte, with recovery from partial frames</li>
+          <li>Pure-Python SHA-256 verified against seven reference vectors</li>
+          <li>Latency from face to digit: about 0.6 s</li>
+          <li>Three branches, pull requests and merge commits kept in the history</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/orangehearting/ProjectRobot2_2026">Repository</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/orangehearting/ProjectRobot2_2026#readme">Build notes</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Coursework: sensors and microcontrollers</h3>
+          <p class="meta">2024 - 2026 &middot; individual</p>
+        </div>
+        <p>
+          Laboratory work on STM32 and Arduino boards: reading a datasheet, wiring a sensor,
+          sampling an analogue signal and explaining the noise. Smaller than the project above
+          and the reason I can read a schematic without guessing.
+        </p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2><span class="num">03</span> Skills</h2>
+      <dl class="skill-list">
+        <div>
+          <dt>Languages</dt>
+          <dd>Python, MicroPython, C (course level), SQL, HTML and CSS</dd>
+        </div>
+        <div>
+          <dt>Hardware</dt>
+          <dd>UART, I2C, GPIO, micro:bit, STM32 basics, multimeter and logic analyser</dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd>Git and GitHub, Linux shell, VS Code, KiCad (beginner), Word and Excel</dd>
+        </div>
+        <div>
+          <dt>Working</dt>
+          <dd>Technical writing in English, sprint planning, code review, hardware debugging</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2><span class="num">04</span> Education</h2>
+      <div class="entry">
+        <p class="entry-title">BEng Internet of Things Engineering</p>
+        <p class="meta">Nanjing University of Information Science and Technology (NUIST) and
+          South East Technological University (SETU), joint programme &middot; 2024 - 2028</p>
+        <p>
+          Modules in circuits, embedded systems, networking, signals and software engineering,
+          with the SETU modules taught and assessed in English. Third year currently in progress.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2><span class="num">05</span> Contact</h2>
+      <p>
+        The quickest route is email: <a href="mailto:13615115272@163.com">13615115272@163.com</a>.
+        Code and commit history are on <a href="https://github.com/orangehearting">GitHub</a>.
+        I am looking for a summer 2027 internship in embedded or IoT engineering.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Wang Ziwen &middot; built as static HTML, hosted on GitHub Pages &middot; last updated November 2026</p>
+  </footer>
+
+</div>
+</body>
+</html>
